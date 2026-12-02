@@ -1,0 +1,14 @@
+DistilBERT checkpoints are not included due to size constraints (~3GB).
+
+Download them here:
+https://drive.google.com/drive/folders/1lgvblyg6_CZnIcFPcaG1iOLj1RCVK9UL?usp=sharing
+
+After downloading, place the following folders inside the /code/ directory:
+
+- distilbert_O/
+- distilbert_C/
+- distilbert_E/
+- distilbert_A/
+- distilbert_N/
+
+Then run the notebook as is.

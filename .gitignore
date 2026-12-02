@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+
+# Large model checkpoints (download separately, see code/CHEKPOINTS_LINK.txt)
+code/distilbert_*/
