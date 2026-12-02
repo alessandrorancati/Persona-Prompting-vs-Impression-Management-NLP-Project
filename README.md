@@ -1,10 +1,10 @@
 # Persona Prompting vs. Impression Management: Do LLMs Preserve Personality in Job Interviews?
 
-A course project for **Natural Language Processing** by **Federico Giachetti, Alessandro Rancati and Piergiorgio Zannella**.
+A course project for **Natural Language Processing**.
 
 Job interviews often assess personality without saying so, and LLMs are increasingly used to simulate candidate answers. This project asks whether an LLM told to play a candidate with a given personality actually *keeps* that personality in its answers, or whether it drifts toward the polished "ideal candidate" that real applicants also try to present (**Impression Management**, IM).
 
-📄 The full write-up is in [`project_report_16.pdf`](project_report_16.pdf).
+📄 The full write-up is in [`project_report.pdf`](project_report.pdf).
 
 ---
 
@@ -71,7 +71,7 @@ Personality prediction from a single text turns out to be hard. DistilBERT is th
 ```
 .
 ├── README.md
-├── project_report_16.pdf                        # full report with appendix (prompts, rubrics, all tables)
+├── project_report.pdf                           # full report with appendix (prompts, rubrics, all tables)
 └── code/
     ├── Notebook.ipynb                           # the whole pipeline: data → EDA → classification → generation → evaluation → analysis
     ├── CHEKPOINTS_LINK.txt                      # link to the fine-tuned DistilBERT checkpoints
